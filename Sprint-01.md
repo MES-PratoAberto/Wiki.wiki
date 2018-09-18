@@ -10,5 +10,5 @@
 * [Criar CRUD de usuários](https://github.com/MES-PratoAberto/SME-PratoAberto-API/issues/4)
 * [Eliminar code smells do código](https://github.com/MES-PratoAberto/SME-PratoAberto-API/issues/5)
 * [Eliminar código duplicado](https://github.com/MES-PratoAberto/SME-PratoAberto-API/issues/6)
-* [CRUD de usuário(Editor)](https://github.com/MES-PratoAberto/SME-PratoAberto-Editor/issues/1)
-* [Teste CRUD de usuário](https://github.com/MES-PratoAberto/SME-PratoAberto-Editor/issues/2)
+* [Erro da faixa etária](https://github.com/MES-PratoAberto/SME-PratoAberto-API/issues/7)
+* [Ignorar acentos na busca por escolas](https://github.com/MES-PratoAberto/SME-PratoAberto-API/issues/8)
