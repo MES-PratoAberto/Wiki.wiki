@@ -5,3 +5,5 @@
 <p align="justify">A seguir serão mostrados <i>prints</i> de antes e depois dessa sprint.</p>
 
 <img src="https://raw.githubusercontent.com/wiki/MES-PratoAberto/Wiki/img/inicial.png" >
+
+[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/MES-PratoAberto/Wiki/img/inicial.png)
